@@ -74,6 +74,7 @@ zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 # Aliases
 alias ls='ls --color'
 alias vim='nvim'
+alias task='go-task'
 
 # Shell integrations
 eval "$(fzf --zsh)"
@@ -95,3 +96,9 @@ source <(kubectl completion zsh)
 # NVM
 export NVM_DIR="$HOME/.nvm"
   [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"
+
+export KUBE_EDITOR=nvim
+
+# Add SSH keys to Keychain
+# eval $(keychain --eval --quiet github)
+
